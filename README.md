@@ -48,7 +48,7 @@ you drive on top of it (see below).
 ## Install
 
 ```bash
-pip install codex-bridge   # once published
+pip install git+https://github.com/antonio-pitocco/codex-bridge
 # or, from a checkout:
 pip install -e .
 ```
